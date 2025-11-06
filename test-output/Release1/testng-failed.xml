@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Release1]" guice-stage="DEVELOPMENT">
+  <parameter name="uname" value="Admin"/>
+  <parameter name="browserName" value="Chrome"/>
+  <parameter name="pwd" value="admin123"/>
+  <parameter name="url" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"/>
+  <test thread-count="5" name="TestNGConcepts(failed)">
+    <classes>
+      <class name="testNGConcepts.ParametersInTestNG">
+        <methods>
+          <include name="loginPage" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- testNGConcepts.ParametersInTestNG -->
+    </classes>
+  </test> <!-- TestNGConcepts(failed) -->
+</suite> <!-- Failed suite [Release1] -->
